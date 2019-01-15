@@ -23,7 +23,7 @@ Hello FERRY EMELINE !
 Hello GENG ALEXIS !
 ```
 
-Exemple d'un jeu test ne prenant pas le format en compte :
+Exemple d'un jeu test ne prenant pas le format CSV en compte :
 
 ```
 erreur,test
