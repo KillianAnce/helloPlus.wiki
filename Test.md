@@ -2,7 +2,7 @@
 
 ## Exemple d'utilisation
 
-Le format accepté par l'application **NOM;PRENOM**
+Le format CSV accepté par l'application **NOM;PRENOM**
 ```
 #NOM;PRENOM
 AUBRY;RODOLPHE
