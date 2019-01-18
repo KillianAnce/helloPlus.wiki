@@ -1,9 +1,9 @@
 # Manuel technique
 
 ## Méthode de parsing du fichier CSV
-Cette méthode permet de parser un fichier csv passé en entrée du FileReader.
-Les commentaires du fichier CSV doivent être délimité par **#**.
-Le délimiteur entre les champs est **;**.
+Cette méthode permet de parser un fichier csv passé en entrée du FileReader.\
+Les commentaires du fichier CSV doivent être délimité par `#` .\
+Le délimiteur entre les champs est `;`
 
 ```
          /**
