@@ -2,6 +2,9 @@
 
 ## Exemple d'un jeu test ne prenant pas le format CSV en compte :
 
+L'exemple du fichier csv suivant n'est pas fonctionnelle car il utilise le délimiteur `,` au lieu de `;`. 
+Le bon formalisme d'un fichier csv 
+
 ```
 erreur,test
 blabla,jean
